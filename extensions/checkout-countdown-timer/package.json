@@ -1,0 +1,11 @@
+{
+  "name": "checkout-countdown-timer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@shopify/ui-extensions": "2026.10.3",
+    "@preact/signals": "2.12.0",
+    "preact": "10.29.8"
+  }
+}

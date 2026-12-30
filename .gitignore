@@ -1,0 +1,10 @@
+node_modules/
+.shopify/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+extensions/*/manifest.json
+shopify.app.checkout-countdown-timer.toml

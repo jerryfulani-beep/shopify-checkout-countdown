@@ -1,0 +1,26 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Checkout Countdown Timer"
+handle = "checkout-countdown-timer"
+uid = "d3e99aae-c8a8-fae4-b3b2-867b8050ac2f36fa1f65"
+type = "ui_extension"
+
+[[extensions.targeting]]
+target = "purchase.checkout.block.render"
+module = "./src/Checkout.jsx"
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "duration_minutes"
+type = "number_integer"
+name = "Duration (minutes)"
+description = "Countdown length. Leave blank to use 10 minutes."
+
+[[extensions.settings.fields.validations]]
+name = "min"
+value = "1"
+
+[[extensions.settings.fields.validations]]
+name = "max"
+value = "99"

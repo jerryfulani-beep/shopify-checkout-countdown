@@ -1,0 +1,15 @@
+# Starter configuration. Replace this placeholder by running npm run link:app
+# and creating a new app in your own Shopify development organization.
+client_id = "00000000000000000000000000000000"
+name = "Checkout Countdown Timer"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+
+[access_scopes]
+scopes = ""
+
+[auth]
+redirect_urls = ["https://shopify.dev/apps/default-app-home/api/auth"]
+
+[webhooks]
+api_version = "2026-10"
